@@ -28,8 +28,15 @@
 
 # Carte Prises
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/)
 [![Release](https://img.shields.io/github/v/release/Marlboro62/prises-card)](https://github.com/Marlboro62/prises-card/releases)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
+[![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
+[![Licence](https://img.shields.io/github/license/Marlboro62/prises-card)](LICENSE)
+[![Home Assistant 2025.1+](https://img.shields.io/badge/Home%20Assistant-2025.1%2B-41BDF5.svg)](https://www.home-assistant.io/)
+
+[![CI](https://img.shields.io/github/actions/workflow/status/Marlboro62/prises-card/release.yml?branch=main&label=CI)](https://github.com/Marlboro62/prises-card/actions/workflows/release.yml)
+[![Activité des commits](https://img.shields.io/github/commit-activity/y/Marlboro62/prises-card)](https://github.com/Marlboro62/prises-card/commits/main)
+[![Forum HACF](https://img.shields.io/badge/forum-HACF-green.svg)](https://forum.hacf.fr/t/84944)
 
 **Toutes vos prises connectées, rangées par pièce**, dans une carte Lovelace au style des cartes MyElectricalData new ([Carte Enedis Linky New](https://github.com/Marlboro62/content-card-linky-new)), des [Cartes Serveur HA](https://github.com/Marlboro62/serveur-ha-card) et de la [Carte Lumières](https://github.com/Marlboro62/lumieres-card) : thème bleu nuit, version claire, ou thème Home Assistant.
 
