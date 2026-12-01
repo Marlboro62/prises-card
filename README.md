@@ -173,4 +173,4 @@ Ouvrez une [issue GitHub](https://github.com/Marlboro62/prises-card/issues), ave
 
 ## Licence
 
-MIT
+[MIT](LICENSE) © 2026 Marlboro62
